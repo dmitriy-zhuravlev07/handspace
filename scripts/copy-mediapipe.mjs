@@ -18,8 +18,5 @@ for (const f of files) {
   console.log(`[mediapipe] copied ${f}`)
 }
 
-if (!existsSync(join(root, 'public', 'models', 'hand_landmarker.task'))) {
-  console.warn(
-    '[mediapipe] The camera model is missing. Run npm run setup:camera to enable hand tracking.',
-  )
-}
+// The hand model itself is fetched and checksum-verified by setup-camera.mjs, which
+// runs right after this script.

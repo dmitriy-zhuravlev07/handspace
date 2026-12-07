@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "setup:camera": "node scripts/setup-camera.mjs",
-    "predev": "node scripts/copy-mediapipe.mjs",
+    "predev": "node scripts/copy-mediapipe.mjs && node scripts/setup-camera.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/copy-mediapipe.mjs",
+    "prebuild": "node scripts/copy-mediapipe.mjs && node scripts/setup-camera.mjs",
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview"
