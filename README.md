@@ -2,6 +2,8 @@
 
 Handspace is a browser-based gesture lab with five interactive 3D experiments. Use a mouse, a touchscreen, or a webcam to steer light, disturb a particle field, draw in space, explore the Solar System, and patch together a signal graph.
 
+[Open the live demo](https://handspace.dzlabs.workers.dev/)
+
 ![The Light experiment in Handspace, with a lit sculpture, orbiting light source, and scene controls](docs/screenshots/handspace-light.png)
 
 ## Experiments
