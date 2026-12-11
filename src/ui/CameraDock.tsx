@@ -5,6 +5,7 @@ import { loadHandLandmarker, startTracking, stopTracking } from '../input/hand/h
 import { pointer } from '../input/pointer'
 import { useApp } from '../state/appStore'
 import { Glass } from './Glass'
+import { PHONE_QUERY, useMedia } from './useMedia'
 
 /**
  * Camera permission, preview and hand-tracking status. The video is processed in the
@@ -184,6 +185,7 @@ function HandOverlay() {
 
 export function CameraDock() {
   const t = useT()
+  const phone = useMedia(PHONE_QUERY)
   const status = useApp((s) => s.cameraStatus)
   const stream = useApp((s) => s.cameraStream)
   const tracker = useHand((s) => s.tracker)
@@ -230,7 +232,9 @@ export function CameraDock() {
       as="section"
       className="camera-dock rise"
       data-status={status}
-      radius={28}
+      // Corners stay concentric with what sits inside: 28 = 18 + 10px padding on wide
+      // screens, 24 = 20 + 4px on phones (the round button is 40px, so radius 20 too).
+      radius={phone ? 24 : 28}
       bezel={20}
       refraction={40}
       frost={8}
