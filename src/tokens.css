@@ -1,0 +1,25 @@
+/* Design tokens shared by the app (styles.css) and the 404 page. */
+
+:root {
+  --bg: #04060a;
+  --ink: #eef5fa;
+  --ink-2: #9cadbd;
+  --ink-3: #5a6878;
+  --accent: #7df9ff;
+  --accent-deep: #2fdcf0;
+  --accent-glow: rgba(80, 236, 255, 0.45);
+  --violet: #b9a2ff;
+  --amber: #ffbf6e;
+  --lime: #b9ff7a;
+  --hair: rgba(255, 255, 255, 0.08);
+  --hair-2: rgba(255, 255, 255, 0.14);
+
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', system-ui, sans-serif;
+  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  --gutter: 24px;
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.42, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}

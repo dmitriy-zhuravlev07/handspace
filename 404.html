@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found — Handspace</title>
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#05070b" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body class="nf">
+    <!-- English text is the no-JS fallback; src/notFound/main.ts swaps in the visitor's language. -->
+    <main class="nf-card glass">
+      <header class="nf-top">
+        <a class="nf-brand" href="/" data-i18n-aria="brandHome" aria-label="Handspace home page">
+          <img src="/favicon.svg" alt="" width="28" height="28" />
+          <span>HANDSPACE</span>
+        </a>
+        <div class="nf-lang" role="radiogroup" data-i18n-aria="language" aria-label="Interface language"></div>
+      </header>
+
+      <figure class="nf-frame" role="img" data-i18n-aria="art" aria-label="An empty camera frame with no signal">
+        <span class="nf-code" aria-hidden="true">404</span>
+        <span class="nf-corner" data-c="tl"></span>
+        <span class="nf-corner" data-c="tr"></span>
+        <span class="nf-corner" data-c="bl"></span>
+        <span class="nf-corner" data-c="br"></span>
+        <figcaption class="nf-badge"><span class="nf-dot"></span><span data-i18n="badge">NO SIGNAL</span></figcaption>
+      </figure>
+
+      <p class="nf-eyebrow" data-i18n="eyebrow">ERROR 404 · NOT FOUND</p>
+      <h1 class="nf-title" data-i18n="heading">This page is out of frame</h1>
+      <p class="nf-text" data-i18n="text">
+        Nothing lives at this address. The link may be outdated or mistyped, or the page has moved.
+      </p>
+
+      <p class="nf-path">
+        <span class="nf-path-label" data-i18n="requested">ADDRESS</span>
+        <code class="nf-path-value"></code>
+      </p>
+
+      <div class="nf-actions">
+        <a class="btn btn-accent" href="/">
+          <span data-i18n="home">Open Handspace</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+
+      <footer class="nf-hint">
+        <span data-i18n="hint">All five experiments are on the home page:</span>
+        <span class="nf-scenes">Light · Field · Trace · Orbit · Nodes</span>
+      </footer>
+    </main>
+    <script type="module" src="/src/notFound/main.ts"></script>
+  </body>
+</html>
