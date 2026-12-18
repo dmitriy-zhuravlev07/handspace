@@ -78,3 +78,7 @@ Serve `dist/` with a static host. For a build with webcam support, run `npm run 
 ## Credits
 
 Handspace is a portfolio project by [Dmytro Zhuravlov](https://github.com/dmitriy-zhuravlev07). It uses [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) for hand tracking and Inter, Space Grotesk, and JetBrains Mono for typography.
+
+## License
+
+All rights reserved for the original Handspace materials. See [LICENSE](LICENSE) for details. Third-party components are governed by their respective licenses.
