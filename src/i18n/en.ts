@@ -4,7 +4,7 @@
  */
 export const en = {
   brand: {
-    sub: 'GESTURE LAB — v0.1',
+    sub: 'Gesture lab',
   },
 
   language: {
@@ -190,11 +190,11 @@ export const en = {
     hide: (section: string) => `Hide ${section}`,
     /** First dropdown: what the gestures do in the open scene. */
     sceneTitle: (scene: string) => `In ${scene}`,
-    sceneSub: 'GESTURES · MOUSE',
-    sceneSubTouch: 'GESTURES · TOUCH',
+    sceneSub: 'By hand or with the mouse',
+    sceneSubTouch: 'By hand or by touch',
     /** Second dropdown: gestures that work everywhere. */
     basicsTitle: 'Basics',
-    basicsSub: 'ANY SCENE',
+    basicsSub: 'Works everywhere',
     scenes: {
       light: {
         drag: { title: 'Pinch + move', text: 'Orbit the light around the sculpture.', mouse: 'Drag', touch: 'Drag' },

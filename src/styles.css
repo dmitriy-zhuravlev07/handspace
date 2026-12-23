@@ -207,10 +207,8 @@ button {
 }
 
 .brand-sub {
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 12px;
   color: var(--ink-3);
-  letter-spacing: 0.14em;
 }
 
 @keyframes spin {
@@ -272,7 +270,6 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
   transition: color 0.3s;
 }
 
@@ -284,18 +281,6 @@ button {
 .tab[aria-selected='true'] {
   color: #fff;
   text-shadow: 0 0 18px rgba(125, 249, 255, 0.6);
-}
-
-.tab-index {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  color: var(--ink-3);
-  transition: color 0.3s;
-}
-
-.tab[aria-selected='true'] .tab-index {
-  color: var(--accent);
 }
 
 .tab-label {
@@ -1148,10 +1133,11 @@ button {
   color: rgba(125, 249, 255, 0.55);
 }
 
+/* Sits inside the corner bracket, clear of its lines. */
 .vf-badge {
   position: absolute;
-  left: 12px;
-  bottom: 12px;
+  left: 21px;
+  bottom: 20px;
   display: flex;
   align-items: center;
   gap: 7px;
@@ -1252,11 +1238,8 @@ button {
 }
 
 .guide-sub {
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.12em;
+  font-size: 12px;
   color: var(--ink-3);
-  text-transform: uppercase;
 }
 
 .guide-chevron {
@@ -1913,9 +1896,6 @@ button {
     min-width: 0;
     height: 52px;
     padding: 0 18px;
-  }
-  .tab-index {
-    display: none;
   }
   .panel {
     top: auto;
@@ -2739,9 +2719,6 @@ button {
     min-width: 92px;
     padding: 0 12px;
   }
-  .tab-index {
-    display: none;
-  }
 }
 
 /* An open node (settings showing) sits above its neighbours. */
@@ -3377,10 +3354,7 @@ html {
 }
 
 .intro-chip-text span {
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 12px;
   color: var(--ink-3);
 }
 

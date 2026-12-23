@@ -3,7 +3,7 @@ import type { Messages } from './en'
 /** Ukrainian interface text. Kept close to the English length so the layout holds. */
 export const uk: Messages = {
   brand: {
-    sub: 'GESTURE LAB — v0.1',
+    sub: 'Gesture lab',
   },
 
   language: {
@@ -188,10 +188,10 @@ export const uk: Messages = {
     show: (section: string) => `Показати: ${section}`,
     hide: (section: string) => `Сховати: ${section}`,
     sceneTitle: (scene: string) => `${scene}: жести`,
-    sceneSub: 'ЖЕСТИ · МИША',
-    sceneSubTouch: 'ЖЕСТИ · ДОТИКИ',
+    sceneSub: 'Рукою чи мишею',
+    sceneSubTouch: 'Рукою чи дотиком',
     basicsTitle: 'Основи',
-    basicsSub: 'БУДЬ-ЯКА СЦЕНА',
+    basicsSub: 'Працює всюди',
     scenes: {
       light: {
         drag: { title: 'Щипок + рух', text: 'Світло кружляє довкола скульптури.', mouse: 'Тягнути', touch: 'Тягнути' },

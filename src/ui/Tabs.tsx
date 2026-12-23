@@ -93,7 +93,7 @@ export function Tabs() {
           aria-hidden="true"
           style={{ translate: `${indicator.x}px 0`, width: indicator.w }}
         />
-        {TABS.map((tb, i) => (
+        {TABS.map((tb) => (
           <button
             key={tb.id}
             ref={(el) => {
@@ -105,7 +105,6 @@ export function Tabs() {
             aria-selected={tb.id === tab}
             onClick={() => setTab(tb.id)}
           >
-            <span className="tab-index">{String(i + 1).padStart(2, "0")}</span>
             <span className="tab-label">{t.tabs[tb.id]}</span>
           </button>
         ))}

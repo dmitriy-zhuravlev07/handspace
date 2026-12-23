@@ -3,7 +3,7 @@ import type { Messages } from './en'
 /** Russian interface text. Kept close to the English length so the layout holds. */
 export const ru: Messages = {
   brand: {
-    sub: 'GESTURE LAB — v0.1',
+    sub: 'Gesture lab',
   },
 
   language: {
@@ -188,10 +188,10 @@ export const ru: Messages = {
     show: (section: string) => `Показать: ${section}`,
     hide: (section: string) => `Скрыть: ${section}`,
     sceneTitle: (scene: string) => `${scene}: жесты`,
-    sceneSub: 'ЖЕСТЫ · МЫШЬ',
-    sceneSubTouch: 'ЖЕСТЫ · КАСАНИЯ',
+    sceneSub: 'Рукой или мышью',
+    sceneSubTouch: 'Рукой или касанием',
     basicsTitle: 'Основы',
-    basicsSub: 'ЛЮБАЯ СЦЕНА',
+    basicsSub: 'Работает везде',
     scenes: {
       light: {
         drag: { title: 'Щипок + движение', text: 'Свет кружит вокруг скульптуры.', mouse: 'Тянуть', touch: 'Тянуть' },
